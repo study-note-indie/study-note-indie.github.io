@@ -6,8 +6,8 @@ App viết tay & giảng dạy cho Windows — chữ xấu → chữ đẹp, v�
 
 ## Tải bản Beta mới nhất
 
-- **Phiên bản hiện tại: v1.2.0-beta.2** (24/12/2026)
-- ⬇️ [Tải NoteStudy-Setup-1.2.0-beta.2.exe](https://github.com/study-note-indie/study-note-indie.github.io/releases/download/v1.2.0-beta.2/NoteStudy-Setup-1.2.0-beta.2.exe)
+- **Phiên bản hiện tại: v1.2.0-beta.3** (24/12/2026)
+- ⬇️ [Tải NoteStudy-Setup-1.2.0-beta.3.exe](https://github.com/study-note-indie/study-note-indie.github.io/releases/download/v1.2.0-beta.3/NoteStudy-Setup-1.2.0-beta.3.exe)
 - Tất cả các bản: [Releases](https://github.com/study-note-indie/study-note-indie.github.io/releases)
 - Trang giới thiệu: https://study-note-indie.github.io/
 
@@ -17,7 +17,7 @@ Từ beta.2, app **tự động kiểm tra cập nhật** qua GitHub Releases: t
 
 ## Cập nhật / Changelog
 
-### v1.2.0-beta.2 — 24/12/2026 (mới nhất)
+### v1.2.0-beta.3 — 24/12/2026 (mới nhất)
 - Kích hoạt tự động cập nhật qua GitHub Releases (kênh beta).
 - Trang giới thiệu + README công khai tại repo này; bộ cài phát hành qua Releases.
 
