@@ -40,7 +40,7 @@ Từ beta.2, app **tự động kiểm tra cập nhật** qua GitHub Releases: t
 ## Cộng đồng
 
 - 🎵 TikTok: https://www.tiktok.com/@note_study_indie
-- 💬 Discord (báo lỗi / góp ý): https://discord.gg/vX8MX96PG
+- 💬 Discord (báo lỗi / góp ý): https://discord.gg/gb46wJxRtF
 
 Muốn thử Beta thì comment **"BETA"** trên TikTok hoặc vào Discord nhé!
 ## Bản demo
