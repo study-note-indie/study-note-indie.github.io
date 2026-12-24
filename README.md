@@ -18,6 +18,10 @@ Từ beta.2, app **tự động kiểm tra cập nhật** qua GitHub Releases: t
 ## Cập nhật / Changelog
 
 ### v1.2.0-beta.3 — 24/12/2026 (mới nhất)
+- Chủ đề theo mùa: tự động theo thời điểm hoặc chọn thủ công.
+- Sửa lỗi Họp nhanh: không cần đăng nhập.
+
+### v1.2.0-beta.2 — 24/12/2026
 - Kích hoạt tự động cập nhật qua GitHub Releases (kênh beta).
 - Trang giới thiệu + README công khai tại repo này; bộ cài phát hành qua Releases.
 
