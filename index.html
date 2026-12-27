@@ -373,9 +373,6 @@ footer .hand{font-size:19px}
 .ns-acc-caption p.ns-acc-kicker{margin:0 0 4px;color:#5eead4}
 .ns-acc-cta{display:inline-block;background:#f5a623;color:#231a02;font-weight:800;padding:10px 18px;border-radius:12px;text-decoration:none}
 .ns-acc-note{color:var(--ink2);font-size:14.5px;margin:16px 2px 0;line-height:1.6}
-.ns-acc-toggles{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.ns-acc-toggles button{background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
-.ns-acc-toggles button[aria-pressed="true"]{background:var(--blue-soft);border-color:var(--blue)}
 #showcase.weak .ns-acc-panel,#showcase.weak .ns-acc-caption,#showcase.weak .ns-acc-panel::after{transition-duration:.01s}
 #showcase.reduced .ns-acc-panel,#showcase.reduced .ns-acc-caption,#showcase.reduced .ns-acc-panel::after{transition:none}
 @media (max-width:760px){
@@ -474,8 +471,6 @@ footer .hand{font-size:19px}
       </article>
   </div>
   <p class="ns-acc-note">Tài liệu/PDF mở ra sẽ <b>chia đôi màn hình</b> (đề một bên, bài một bên); còn ảnh chèn vào thì <b>nổi tự do trên trang ghi</b> để kéo, xoay và ghi đè lên.</p>
-  <div class="ns-acc-toggles"><button id="nsWeakBtn" aria-pressed="false">🪶 Máy yếu</button>
-  <button id="nsReducedBtn" aria-pressed="false">🧘 Giảm chuyển động</button></div>
 </section>
 
 <section id="lam-dep-chu">
@@ -1049,7 +1044,6 @@ document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
   var acc=sec.querySelector('.ns-acc');
   var panels=[].slice.call(sec.querySelectorAll('.ns-acc-panel'));
   var cur=1,timer=null,touched=false,visible=false;
-  var weak=document.getElementById('nsWeakBtn'),reduced=document.getElementById('nsReducedBtn');
   function setActive(i){cur=i;panels.forEach(function(p,j){p.classList.toggle('active',j===i);p.setAttribute('aria-expanded',j===i)})}
   function stopAuto(){touched=true;clearInterval(timer)}
   function startAuto(){clearInterval(timer);
@@ -1071,11 +1065,8 @@ document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(en){visible=en[0].isIntersecting;startAuto()},{threshold:.15}).observe(sec);
   } else { visible=true; }
-  function toggle(btn,cls){var on=sec.classList.toggle(cls);btn.setAttribute('aria-pressed',on);if(on)clearInterval(timer);else startAuto()}
-  weak.onclick=function(){toggle(weak,'weak')};
-  reduced.onclick=function(){toggle(reduced,'reduced')};
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches){sec.classList.add('reduced');reduced.setAttribute('aria-pressed','true')}
-  if(matchMedia('(max-width:760px) and (pointer:coarse)').matches){sec.classList.add('weak');weak.setAttribute('aria-pressed','true')}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)sec.classList.add('reduced');
+  if(matchMedia('(max-width:760px) and (pointer:coarse)').matches)sec.classList.add('weak');
   startAuto();
 })();
 </script>
