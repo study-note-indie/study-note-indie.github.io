@@ -52,7 +52,7 @@ Hãy lưu bài trước khi cập nhật, vì ứng dụng có thể đóng cư�
 ## Cộng đồng
 
 - 🎵 TikTok: https://www.tiktok.com/@note_study_indie
-- 💬 Discord (báo lỗi / góp ý): https://discord.gg/H6QyMf2S8C
+- 💬 Discord (báo lỗi / góp ý): https://discord.gg/QNwMpjmQK
 
 ## Bản demo
 
