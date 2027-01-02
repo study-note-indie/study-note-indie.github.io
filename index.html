@@ -588,7 +588,7 @@ footer .hand{font-size:19px}.socials{display:flex;gap:8px;align-items:center;fle
    APP_VERSION / DOWNLOAD_SIZE_LABEL: cập nhật khi ra bản mới —
      nhãn phiên bản + dung lượng trên mọi nút tải tự đổi theo.
    ĐẶT TÊN PHIÊN BẢN (kiểu Minecraft): khi chưa phát hành chính thức,
-     mọi bản đều là Release — "x.y.z-beta.N" (beta.1, beta.2, …) kèm
+     mọi bản đều là Release — "x.y.z-beta.N" (beta.1, …) kèm
      nhãn RELEASE trên trang. Khi thật sự sẵn sàng mới bỏ hậu tố Release
      để thành bản Release chính thức.
    WEB_VERSION_URL: bản web một file (link phụ nhỏ ở chân trang,
@@ -674,7 +674,7 @@ document.getElementById("changelogList").innerHTML = CHANGELOG.map(function(rel,
         ? '<div class="rel-actions"><a class="btn primary btn-dl js-download" href="' + DOWNLOAD_EXE_URL + '" download>'
           + '<span class="dl-main">⬇ Tải bản v' + APP_VERSION + ' cho Windows</span>'
           + '<span class="dl-sub js-dl-sub">v' + APP_VERSION + " · " + DOWNLOAD_SIZE_LABEL + ' · Windows 10/11 64-bit</span></a>'
-          + '<span class="rel-note">Cài một lần · chạy offline · không cần tài khoản</span></div>'
+          + '<span class="rel-note">Cài một lần · chạy offline · không cần tài khoản</span></div><div class="rel-note" style="word-break:break-all;margin-top:.5rem">SHA-256 — Setup: <code>75ccc78ba628f2108ba6c1a1d6134b5592fecf4341a9c2c128812ed97be132ee</code><br>Portable: <code>12483ba6561c716fa8203178206e97af362f3311d770de7d1b129c6a12376ce2</code></div>'
         : "")
     + "</div></article>";
 }).join("");
